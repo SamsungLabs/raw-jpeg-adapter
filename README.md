@@ -1,4 +1,4 @@
-# Raw-JPEG Adapter
+# Raw-JPEG Adapter (ECCV'26)
 
 
 
@@ -19,7 +19,7 @@ This repository contains the code for the paper:
   <img src="/figures/fig1.jpg" alt="Teaser" width="100%">
 </p>
 
-Raw-JPEG Adapter is a lightweight, learnable pre-processing pipeline that adapts raw images before standard JPEG compression using spatial and optionally frequency domain transforms. The operations are fully invertible, with parameters fitting in the JPEG comment field ($<$64 KB), enabling accurate raw reconstruction after JPEG decoding and significantly reducing file size. In this figure, (A) shows the original raw (DNG), stored as JPEG with high compression (quality 25) without our method in (B), and with our method in (C). Error maps for (B) and (C) are shown on the right. 
+Raw-JPEG Adapter is a lightweight, learnable pre-processing pipeline that adapts raw images before standard JPEG compression using spatial and optionally frequency domain transforms. The operations are fully invertible, with parameters fitting in the JPEG comment field (<64 KB), enabling accurate raw reconstruction after JPEG decoding and significantly reducing file size. In this figure, (A) shows the original raw (DNG), stored as JPEG with high compression (quality 25) without our method in (B), and with our method in (C). Error maps for (B) and (C) are shown on the right. 
 
 
 <p align="center">
@@ -115,6 +115,7 @@ Save the JPEG output (default quality = 75).
 Use GPU for inference (default).
 
 **Common Options**:
+
 `--input-file`: (required) Path to the DNG or PNG-16 raw input image.
 
 `--output-dir`: Directory to save output images (default: current directory).
@@ -145,11 +146,11 @@ python demo.py --input-file /path/to/image.dng --jpeg-quality 25 --dct-component
 ## 📄 Citation
 If you use this code in your research, please cite our paper:
 ```
-@article{afifi2025raw,
+@inproceedings{afifi2025raw,
   title={Raw-JPEG Adapter: Efficient Raw Image Compression with JPEG},
   author={Afifi, Mahmoud and Zhang, Ran and Brown, Michael S},
-  journal={arXiv preprint arXiv:2509.19624},
-  year={2025}
+  booktitle={Proceedings of the European Conference on Computer Vision (ECCV)},
+  year={2026}
 }
 ```
 
